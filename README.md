@@ -40,7 +40,7 @@ railway-block-planner/
 You can open `index.html` directly in any modern browser, or serve it using Python's built-in HTTP server:
 
 ```powershell
-cd C:\Users\ANAS\.gemini\antigravity\scratch\railway-block-planner
+cd Smart_India_Hackathon_PS033
 python -m http.server 8080
 ```
 
